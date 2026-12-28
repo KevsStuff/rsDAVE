@@ -1,0 +1,14 @@
+/target/
+/xtask/target/
+/tests/fuzz/target/
+/dependencies/tools/
+/tests/interop/harness/reference-build/
+/tests/interop/harness/bridge-build/
+/tests/interop/harness/browser/node_modules/
+/tests/interop/harness/verification/node_modules/
+/tests/interop/harness/provider-conformance/target/
+/experiments/
+/dependencies/boringssl/lib/
+/bindings/javascript/wasm/libdave.mjs
+/bindings/javascript/wasm/libdave.wasm
+/dependencies/mls-rs/target/

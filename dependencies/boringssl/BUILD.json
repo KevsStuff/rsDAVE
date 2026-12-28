@@ -1,0 +1,314 @@
+{
+  "source": {
+    "project": "BoringSSL",
+    "revision": "f24cd3cd5e22fcfda0080cfe2da127db5b26e8d3",
+    "archive_url": "https://codeload.github.com/google/boringssl/tar.gz/f24cd3cd5e22fcfda0080cfe2da127db5b26e8d3",
+    "archive_sha256": "289e4feb952fc0d9007e2ad546a86d8a059110c0f5dae717915b4c97e832a1ef"
+  },
+  "toolchain": {
+    "clang": "24.0.0git",
+    "llvm_revision": "87a9299d09d9eed3c6f2c3d652b231ae208b8a13",
+    "archive_url": "https://commondatastorage.googleapis.com/chromium-browser-clang/Win/clang-llvmorg-24-init-22876-g87a9299d-6.tar.xz",
+    "archive_sha256": "ff478090b3ba86c5a82b7b8d43add8007627b2b451d412f63b6e05234d131c74",
+    "clang_cl_sha256": "da9b0ff969868f3165cfc512ca19193e231f85b4dce25cb6cb11e0ba432e6467",
+    "nasm": "3.02",
+    "objcopy_sha256": "fb89d0ac2cb01765069a73a062d152741c0f18e6a24566f0e2b650347750a97c",
+    "objcopy_source": "Emscripten SDK 7.0.5 upstream/bin/llvm-objcopy.exe",
+    "nasm_sha256": "04ec2385879f7e1c45dbe76c4020970555de48eeb97c23f59620ede061328f51",
+    "cmake": "4.5.2",
+    "ninja": "1.13.2",
+    "msvc": "14.52.37025",
+    "windows_sdk": "10.0.28000.0",
+    "archives": {
+      "cmake": {
+        "url": "https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-windows-x86_64.zip",
+        "sha256": "146cb18047db605762c0ac1297fc52236d6d03ac0b866a40bbd680534d96d01d"
+      },
+      "ninja": {
+        "url": "https://github.com/ninja-build/ninja/releases/download/v1.13.2/ninja-win.zip",
+        "sha256": "07fc8261b42b20e71d1720b39068c2e14ffcee6396b76fb7a795fb460b78dc65"
+      },
+      "nasm": {
+        "url": "https://www.nasm.us/pub/nasm/releasebuilds/3.02/win64/nasm-3.02-win64.zip",
+        "sha256": "161d0bfaff53c2f9e9f3e69fd0672323ebabafd1268976a5cec11be92a19aee7"
+      }
+    },
+    "chromium_revision": "4f0ad91f9fca41766a43071c55e67873f89770d7",
+    "msvc_servicing_version": "14.52.37032",
+    "msvc_catalog": "VisualStudio/18.13.0+12503.80",
+    "msvc_packages": [
+      {
+        "id": "Microsoft.VC.14.52.Tools.HostX64.TargetX64.base",
+        "version": "14.52.37032",
+        "payloads": [
+          {
+            "fileName": "Microsoft.VC.14.52.Tools.HostX64.TargetX64.base.vsix",
+            "sha256": "0386d1aee8fe2a6800220cae6a2d3b68a2e658557b5ac53dd7bf86eee8044605",
+            "size": 30096564,
+            "url": "https://download.visualstudio.microsoft.com/download/pr/46b417e6-7d6b-4378-ac91-3797f9bff50f/0386d1aee8fe2a6800220cae6a2d3b68a2e658557b5ac53dd7bf86eee8044605/Microsoft.VC.14.52.Tools.HostX64.TargetX64.base.vsix",
+            "signer": {
+              "$ref": "1"
+            }
+          }
+        ]
+      },
+      {
+        "id": "Microsoft.VC.14.52.Tools.HostX64.TargetX64.Res.base",
+        "version": "14.52.37032",
+        "payloads": [
+          {
+            "fileName": "Microsoft.VC.14.52.Tools.HostX64.TargetX64.Res.base.enu.vsix",
+            "sha256": "653d33eb66df4e71e3bcaedfa00ac0de0e1934b0c2a17ed87e3ad99568c49b59",
+            "size": 241051,
+            "url": "https://download.visualstudio.microsoft.com/download/pr/46b417e6-7d6b-4378-ac91-3797f9bff50f/653d33eb66df4e71e3bcaedfa00ac0de0e1934b0c2a17ed87e3ad99568c49b59/Microsoft.VC.14.52.Tools.HostX64.TargetX64.Res.base.enu.vsix",
+            "signer": {
+              "$ref": "1"
+            }
+          }
+        ]
+      },
+      {
+        "id": "Microsoft.VC.14.52.CRT.Headers.base",
+        "version": "14.52.37029",
+        "payloads": [
+          {
+            "fileName": "Microsoft.VC.14.52.CRT.Headers.base.vsix",
+            "sha256": "97fac068e1b7d84d2596394523ffd13f4d93878f7313361d39bbf7579a803fe4",
+            "size": 2097267,
+            "url": "https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/97fac068e1b7d84d2596394523ffd13f4d93878f7313361d39bbf7579a803fe4/Microsoft.VC.14.52.CRT.Headers.base.vsix",
+            "signer": {
+              "$ref": "1"
+            }
+          }
+        ]
+      },
+      {
+        "id": "Microsoft.VC.14.52.CRT.x64.Desktop.base",
+        "version": "14.52.37029",
+        "payloads": [
+          {
+            "fileName": "Microsoft.VC.14.52.CRT.x64.Desktop.base.vsix",
+            "sha256": "6e94791c63d5bd58f1495e2e0ab6c37756f1b06fc9400ef72c729ea0661413d3",
+            "size": 70564099,
+            "url": "https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/6e94791c63d5bd58f1495e2e0ab6c37756f1b06fc9400ef72c729ea0661413d3/Microsoft.VC.14.52.CRT.x64.Desktop.base.vsix",
+            "signer": {
+              "$ref": "1"
+            }
+          }
+        ]
+      },
+      {
+        "id": "Microsoft.VC.14.52.CRT.Redist.X64.base",
+        "version": "14.52.37029",
+        "payloads": [
+          {
+            "fileName": "Microsoft.VC.14.52.CRT.Redist.X64.base.vsix",
+            "sha256": "40d09d7e3ee369b84c7fb47cb76e773c54f2614e24d72fbcbf38a3821f67f86b",
+            "size": 3394118,
+            "url": "https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/40d09d7e3ee369b84c7fb47cb76e773c54f2614e24d72fbcbf38a3821f67f86b/Microsoft.VC.14.52.CRT.Redist.X64.base.vsix",
+            "signer": {
+              "$ref": "1"
+            }
+          }
+        ]
+      },
+      {
+        "id": "Microsoft.VC.14.52.CRT.Source.base",
+        "version": "14.52.37029",
+        "payloads": [
+          {
+            "fileName": "Microsoft.VC.14.52.CRT.Source.base.vsix",
+            "sha256": "d52675bd04dd717bda79e9cfe2cd3c71c705e931c208c27acba6051937ee0af1",
+            "size": 1116406,
+            "url": "https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/d52675bd04dd717bda79e9cfe2cd3c71c705e931c208c27acba6051937ee0af1/Microsoft.VC.14.52.CRT.Source.base.vsix",
+            "signer": {
+              "$ref": "1"
+            }
+          }
+        ]
+      },
+      {
+        "id": "Microsoft.VC.14.52.CRT.x64.Store.base",
+        "version": "14.52.37029",
+        "payloads": [
+          {
+            "fileName": "Microsoft.VC.14.52.CRT.x64.Store.base.vsix",
+            "sha256": "b42af543b1261f0fce5b88fb9fe876c1e3d7579cf768f37cbd676aa571942a07",
+            "size": 30690208,
+            "url": "https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/b42af543b1261f0fce5b88fb9fe876c1e3d7579cf768f37cbd676aa571942a07/Microsoft.VC.14.52.CRT.x64.Store.base.vsix",
+            "signer": {
+              "$ref": "1"
+            }
+          }
+        ]
+      }
+    ],
+    "windows_sdk_release": "10.0.28000.3231",
+    "windows_sdk_packages": {
+      "microsoft.windows.sdk.cpp": {
+        "version": "10.0.28000.3231",
+        "url": "https://api.nuget.org/v3-flatcontainer/microsoft.windows.sdk.cpp/10.0.28000.3231/microsoft.windows.sdk.cpp.10.0.28000.3231.nupkg",
+        "sha256": "bd4d044d4ebde9841fcb89572f803ecf617f13740c433a87a5c1bab6e275fece"
+      },
+      "microsoft.windows.sdk.cpp.x64": {
+        "version": "10.0.28000.3231",
+        "url": "https://api.nuget.org/v3-flatcontainer/microsoft.windows.sdk.cpp.x64/10.0.28000.3231/microsoft.windows.sdk.cpp.x64.10.0.28000.3231.nupkg",
+        "sha256": "283f33573d4a2208247400dec0a62b287d7f35777b4cd039ac09500ffc12b020"
+      },
+      "microsoft.windows.sdk.buildtools": {
+        "version": "10.0.28000.3231",
+        "url": "https://api.nuget.org/v3-flatcontainer/microsoft.windows.sdk.buildtools/10.0.28000.3231/microsoft.windows.sdk.buildtools.10.0.28000.3231.nupkg",
+        "sha256": "8a4264ae5b6294fbe74718f954fe276a5ee88c0df2b2483a6e5f53ce2be963d0"
+      }
+    }
+  },
+  "configuration": {
+    "target": "x86_64-pc-windows-msvc",
+    "generator": "Ninja",
+    "build_type": "Release",
+    "c_flags": "/O2 /Ob2 /DNDEBUG",
+    "path_mapping": "clang-cl -ffile-prefix-map for source and build roots, llvm-objcopy --strip-debug --strip-symbol=.file",
+    "cxx_standard": 17,
+    "targets": [
+      "crypto"
+    ],
+    "assembly": true,
+    "openssl_small": false,
+    "build_testing": false,
+    "lto": false,
+    "pgo": false,
+    "cpu_baseline": "upstream runtime dispatch",
+    "source_patches": false
+  },
+  "bindings": {
+    "generator": "rust-bindgen 0.73.2",
+    "parser": "libclang 18.1.1",
+    "target": "x86_64-pc-windows-msvc",
+    "sha256": "f65990e5f9000608b394a5a02d2fa7f653b47aa97bb1ef0e7634fd9d517fad26",
+    "wrapper_sha256": "8a8f7b84be2c503bac6186be625e3996fb56b69160a39e20a3caa53b8992cced",
+    "generator_source_sha256": "08f512e7967df54c3ced1d188efefbe3cd1f16555b28f734ecd4ffd8d0e866f5"
+  },
+  "license_sha256": "827c8d8fc207c2392794eef9e00fe246f9f61fdcc132556c275be3dd8c3cd97f",
+  "headers_sha256": {
+    "include/openssl/aead.h": "535e654f64d28c998ff1f30662a49382c940626fea8457312ac6750e088bdeb8",
+    "include/openssl/aes.h": "4b50e83dc06664c639162e0bf661ce763f1877e908ecfc95c1c049964ca23c1a",
+    "include/openssl/arm_arch.h": "97ea2d5efa6c86705eb5ce1748ebe7aadf2b6a443a0478e8085f6b215aa00bc1",
+    "include/openssl/asm_base.h": "5864eaf0cbc85aa718f1c052490774f8d48dadbd7d557997b4d8f8a534a92cf8",
+    "include/openssl/asn1.h": "f54076140ac23efebed6c7505c66d030928c3b8c37279977503bbe465cd2a6ab",
+    "include/openssl/asn1t.h": "4c6a53bb263606e8fa11d94c8614b0636dca220db996074096e153ffbe0f7e20",
+    "include/openssl/asn1_mac.h": "381df1896ca8712ac8f7dbbd1edc78ba30fa0c7dcc770c8cbcc4a6c00e918519",
+    "include/openssl/base.h": "dfe926965596447c8db22232d15d55b88149fbb278a0d0ea3e22dc177d5ec317",
+    "include/openssl/base64.h": "3beb84df9961e270353a30249c70f7acb5a0b17d993df76f48fed9fc1ce6ad7e",
+    "include/openssl/bio.h": "4e62cf060cf0d8e54ce5eb73c0b89b50244066500e388ad03c29fd50ce58fa80",
+    "include/openssl/blake2.h": "7b5d72741aa5b479891cba8e564f9a5ddda95bb7053422b64e72fb69bac0d28a",
+    "include/openssl/blowfish.h": "60c14d11c7b6b6d450fa0af441f5b6b591f7125eea17049a3210e4282348efa7",
+    "include/openssl/bn.h": "1f7f56bc337438d5f026f22eae12ecc215ee3dfda534032bd9e0d6d93681a440",
+    "include/openssl/buf.h": "0a385eaa83b3235ec7221c500d83c642ca7314adaee384c79738b8f24699d817",
+    "include/openssl/buffer.h": "505303736b03861eee3c2e69af5d6e05480a241d0a0f248b88b5d28b2ea28656",
+    "include/openssl/bytestring.h": "36bc2ede65936cdd1a5c9697224cb3faa348ff43d7443ff348a366dd65ab76da",
+    "include/openssl/cast.h": "ce14ce9f0eedfecd21dd779752e71c121dd90e99a27594e5cf99b407c6d21f22",
+    "include/openssl/chacha.h": "f7add7c08603f7f779f505d6d953bd49591867237010e099ade2a68fc556d453",
+    "include/openssl/cipher.h": "8bab7c1cc297ea092c2a18341872700b00433ff335a5128e10bf4dc0a05ac8f6",
+    "include/openssl/cmac.h": "213fc920b60c5ed5e37ae9125e54cea765cf2db40b068135b2223ae272b57cf0",
+    "include/openssl/cms.h": "7070c3f5ba6e2c29c667c96f601a0c5c72232494e10fbf48e0ecc33242ed94ca",
+    "include/openssl/conf.h": "38fdd39450b0dc7a6fed7b8a0d5bf52654bce297945eb4c9b44a3d696547282b",
+    "include/openssl/configuration.h": "afd5b37536540025c0e1c8c249fddf0d52472671c5b6c4db855023e1de9efe16",
+    "include/openssl/cpu.h": "37e0794c54903614c6ff1e4ed7bc4cd715c1384b69fe069231d8d17394191d93",
+    "include/openssl/crypto.h": "8f564ce18fbf0d8264a460e7f8f38377f921ccf54a3c6223236b0bd9828dbe66",
+    "include/openssl/ctrdrbg.h": "67058b58a7cc7dbd759084fdf6408f16740f1952ffb9619dc40681d3b2a604eb",
+    "include/openssl/curve25519.h": "cb4e8f8e081824c58ad1d95c34d89000ec9b162efec54baebf1d1b471965017c",
+    "include/openssl/des.h": "c142f8902a3da542a7b87a6ed00747fbfa09484a3b4fdae3fc9806319d91922e",
+    "include/openssl/dh.h": "d8dce46519aab570d1032f0514f1c56ba1cdd223b9c8da0d8a33829c9bf8ff32",
+    "include/openssl/digest.h": "d85d92f018a265587987b9bf0b1b2c216d56f7a2b2e735627fcc2053851e1b91",
+    "include/openssl/dsa.h": "4c4832fafc33d2ee1363174423d5518e955fd023a3fd018f1ce8192498bff39e",
+    "include/openssl/dtls1.h": "14346432daeaa8635337867ead2c3c53c5f48be7ca620499c2bd32bee452a8e6",
+    "include/openssl/ec.h": "5e2fba4f04ed44642fb9d1a4a8548941de0f98f4fc4960e20e04f1de0192e2e6",
+    "include/openssl/ecdh.h": "2c89706b8df5e4cebc34060e4571bd19fd1b224e5f8f45dd138648cc6e417226",
+    "include/openssl/ecdsa.h": "411e982ca05ee30de21d28787782b523215ba37cf92eeaaf2e284258dbaf0bf6",
+    "include/openssl/ec_key.h": "750b52e3fa5fa80510c320498f1b69931145de47f9ad0bbf25cb732e9a079032",
+    "include/openssl/engine.h": "21c845a2c2f46707e428c6831ab77451ac7c7f98d7186df4cc3b4f2a57290beb",
+    "include/openssl/err.h": "027f72c1df6aaf3b3e59c4d009b105b03f437c1ce4ab0e2697cc36a6464ed2cd",
+    "include/openssl/evp.h": "4071d40d05dd7f5c7372de3ebc9af47eeee893aedd98d2d5f869129cb4eebd80",
+    "include/openssl/evp_errors.h": "ae754759636a23de2613d98027f8cddae9228777ee4e0efed487fe790ca7aaf4",
+    "include/openssl/ex_data.h": "739aea8f9b53209f5d7eb691b8eaf2198a9beeb2168ba96e5b9ab8c5ef4ab78f",
+    "include/openssl/e_os2.h": "1e2c0c602b8668c2dbe21bb28c2ba7ccec221ee893b811cdf5c0f8841a29869f",
+    "include/openssl/hkdf.h": "d3b8b1bc5cdf0d9cf622474e3a28a4e00a95e8ce34b8def1b3ca85528f6d8b44",
+    "include/openssl/hmac.h": "ee40cb068eb8dcf4232a5e42fa7635b714699c6f6746b8075ef662c7c8259e96",
+    "include/openssl/hpke.h": "7616074e0f0b739b3844bc1ebc00e7810f06afcefdfa1aac06185cea5e1ba03d",
+    "include/openssl/hrss.h": "c1b3782123346ece2f73d8cab9feb95c089fe7d6365d64a647c9d1b66e3c475d",
+    "include/openssl/is_boringssl.h": "9a5fc2426ef1dc80577ad05df4c127f39066f2766b7c4f1724f4a7e40e3c16c9",
+    "include/openssl/kdf.h": "c45dfb81b7d23d5879660182487c5b8744aa1c8bac5bc155d626342f0a2e4851",
+    "include/openssl/lhash.h": "497edaddda8e4e1dbe0ea2d75b0b1ef5b0d9e680833b4d8dcd4242e300f5faf0",
+    "include/openssl/md4.h": "30e04fdf8ad14d4ea4fd97a842c6ae1e7477d4bfef121f2bb88688b7cf656340",
+    "include/openssl/md5.h": "a5049df0023df53314b4e7cc10c5bb74b77bae271171f3f613b1f1c1099dda38",
+    "include/openssl/mem.h": "0f298ba29b807c82a4a13ac7d65a06505ed050b4eac479e4fac3d2b365d5fda7",
+    "include/openssl/mldsa.h": "74264725958945ae5b91723abb8ddba8dade91f8d2aecbca7831750fb7e5302e",
+    "include/openssl/mlkem.h": "0c7de5cc34d2a9b19f51a2d47ffc9674bd8f04045556e6d19f697a10fb6ca07d",
+    "include/openssl/nid.h": "c5df999fd4df8e825b072c1e0eebc2fa49eabe51199c3067d24673888df7c51d",
+    "include/openssl/obj.h": "bad43c9844bf3f84e4b8834990ea982640409931ce74078fa55e8b6b704c90ed",
+    "include/openssl/objects.h": "ee694cf3de5603a0afa90702bac2984467f96381d9b1c515aee255261b04f074",
+    "include/openssl/obj_mac.h": "557d8cca1a8ca8202c4ab8d909a8c6b51205d22b16c46316b61a339f677592cb",
+    "include/openssl/opensslconf.h": "5e7b8b9f8116f0470e26b6fab8133c907c2a0beb85b6b2f6b861dc0a93abb220",
+    "include/openssl/opensslv.h": "cd5e0a2c5e2f90e9ab769a6e3649faa3ee0a09605b61cca4d5761aac513e8dca",
+    "include/openssl/ossl_typ.h": "7080c676195064662c7e014bc7e7d3ca56b42d707ed458b4c4a1aa38fee21eb9",
+    "include/openssl/params.h": "d60761824563669ccaa50ba67034b6ff1f9a91f3c6c80f0d5cd92ddfb8bce19c",
+    "include/openssl/pem.h": "c70d526f14f4249e44f1a6c73e9c53c07baec8cf73904b740d852e0961e382cb",
+    "include/openssl/pkcs12.h": "9d553ef37579b8ea1e79c2f2ea60e30731634a34febec07cf49f7a43301974e9",
+    "include/openssl/pkcs7.h": "1c461c70d1918c420970bbc0b99d90c2721f66b4a2262e205d3cb9ca3a640b93",
+    "include/openssl/pkcs8.h": "45af5f048ab1932f24d87359501d28504bfb212dcdf27cd9e67c29eb60d1ef59",
+    "include/openssl/poly1305.h": "098084a7ed9699c95f81439741b64f89aa97d369d14c136880798672592b249a",
+    "include/openssl/pool.h": "2e62a750a61fe469dc4d8b8d8972f6021562e7d0bf7e6111d39b3aa207a70ad3",
+    "include/openssl/posix_time.h": "9b5fcc2826ec7d7372d946245c5a9ccd3a46a6a6e009a5b23f1a6f9b3d8a6e41",
+    "include/openssl/prefix_symbols.h": "b431417a8f429cdfe55c48beb949edf0e1e3371174532892590a47557f065f38",
+    "include/openssl/prefix_symbols_internal_c.h": "2a83211b2b40f37ffc1ced562124a0795cd6d2d7ebbf30891a93d59ea8b7f033",
+    "include/openssl/prefix_symbols_internal_S.h": "c271f92397881bc595e69f8cadfe3ee3ce9687e9c8f15ac2326161e3fdde0963",
+    "include/openssl/rand.h": "831a5ffb9c6263269b5a5f7b510b06fb7cf585e91a5c5342656ff5368d0a2d7b",
+    "include/openssl/rc4.h": "448b824fb503e949de5bcf0538facc53fede6db7e07e0af1a450bd768a9021b0",
+    "include/openssl/ripemd.h": "f3837670736a50afd85b4aaa14e49cbb3c197cf28f6460249032a393c61a1e14",
+    "include/openssl/rsa.h": "6d6c566ecfb2af9143c1d9cfc5210ab729eb55dcc15b98c9f2f5df3bcb84d814",
+    "include/openssl/safestack.h": "452ce602199e2c4daa64cb1f99e13a3b44d6bcb369ec10544de18afd624b5f4f",
+    "include/openssl/service_indicator.h": "1c21bbef23b675f5b5f30d5f02004198b00e728ea9f3b68b8fe29454f58bd755",
+    "include/openssl/sha.h": "186e2fc4294a53aa4aeac0396c7968e2307bb776153c59af57c25e5b1bc5f148",
+    "include/openssl/sha2.h": "0db96d34312a0db47a71e4ed5f90e050a2a9f95099e616abc9f2cb12f2ac4dff",
+    "include/openssl/siphash.h": "093f7c0317cde5ddcdade4725d7f1e8322448058134206d0b3007290ce2ba27b",
+    "include/openssl/slhdsa.h": "bb8c918850fe7e6cd53c5dc01e1dca6285ef84e5cdfab816f073ba495a9e6a38",
+    "include/openssl/span.h": "bd56e708b9c7a1906220ac70b83081d173f6b25a6f21e86f19c7459e80ed5732",
+    "include/openssl/srtp.h": "575f16608b3c212bdc8065685866cc7f8cc15535ce9a62a63faf34bc30562dac",
+    "include/openssl/ssl.h": "185fe76f58b2edb9e3c29aa495be49a6c37d756c84a9e4413fb8dfa25290f124",
+    "include/openssl/ssl3.h": "3b369538ee125b3a26d8a3ca984f9fcecd027fa845335a30a21262376996724f",
+    "include/openssl/ssl_deprecated.h": "d1f54f4c65ccba4dc06de26af952ff6202a8ec50143a22ec1d0d13ceecd95848",
+    "include/openssl/stack.h": "0f4ed22cee713f606503851192acbc2ea7d6c076918e9ca05cc24bc8d4fe4b4f",
+    "include/openssl/target.h": "92f91e96efbe79652af2b8a56b2b56ca163484a6567f4fa42b8b9c4f8c966c72",
+    "include/openssl/thread.h": "415c4e46e68d55966dc5229ddc1794fc2cb3eeba5a585ea0b0461c088f2852ab",
+    "include/openssl/time.h": "27324150f712c58522b9a10ea0de522585d30f4f47834f4aaa33d84379946c35",
+    "include/openssl/tls1.h": "56615a8877a7af97a6411a55555664c9589baf907747bedaf03a1d49b8b90cc1",
+    "include/openssl/tls_prf.h": "ef8f24a1179898292d1f1bc3bd340fec17fee80ee23f0159017ae89b58ebf417",
+    "include/openssl/trust_token.h": "6b0f4389cca9002193379db58382f31ecb817f2bd03516684225bdcf30a79a64",
+    "include/openssl/types.h": "afd5b37536540025c0e1c8c249fddf0d52472671c5b6c4db855023e1de9efe16",
+    "include/openssl/type_check.h": "8e008fb2aa3509d043ecce47c47378f36255158e0f67ff716367bcdbf947354e",
+    "include/openssl/x509.h": "d28b256906eedea21c9880e529a6d9b5aed9a9191a24c97a1f8eb8032033af04",
+    "include/openssl/x509v3.h": "2d3053959f303ff9ebb7457554329bdbc0727dd87ed542537cfbe9aa4fce4802",
+    "include/openssl/x509v3_errors.h": "bf5d6f21271973610b3ff1c0a017d0f7557b9b1799c29f7a12ae3004ce90280f",
+    "include/openssl/x509_vfy.h": "b6ef1735a5fab43fca1c30de68d5ca1e158be4e193ba75929bfe0ff85e860c8b",
+    "include/openssl/xwing.h": "680cde2d69133345374d5a398c5ce12cc483712b0174aaacdd42673146da978b",
+    "include/openssl/pki/certificate.h": "cb24d19f7c1a0a6fbb2aa629e8b2798d0748aa036efdb40fba75730585a928e1",
+    "include/openssl/pki/ocsp.h": "888eed5bd636e8a96963d3b56f2257e68598ba3d7e7586b516bc1ee0e02a85ab",
+    "include/openssl/pki/signature_verify_cache.h": "f2bea3b0259ab7db5ef0a901c17b820c1867263fdb89b3fb4538626580999644",
+    "include/openssl/pki/verify.h": "a41ce72e07b2da09f80518926fea41e36c92c735fb8e4d02d85f1dbd7c66de29",
+    "include/openssl/pki/verify_error.h": "2aa23d6c7c218066b702ab5f6f4cbe72dde23d354d6eff67897fea6259618012"
+  },
+  "libraries": {
+    "md": {
+      "path": "lib/x86_64-pc-windows-msvc/md/crypto.lib",
+      "runtime": "MultiThreadedDLL",
+      "bytes": 4822086,
+      "sha256": "f48bd3a0a05eafa0dadb8598a1f3cfd067719e66dc1d06edf145f70088c90a37"
+    },
+    "mt": {
+      "path": "lib/x86_64-pc-windows-msvc/mt/crypto.lib",
+      "runtime": "MultiThreaded",
+      "bytes": 4820628,
+      "sha256": "54588b0edcd32473bd8604cca6225f80c87ef02357032c9053844586b63e4c0e"
+    }
+  }
+}

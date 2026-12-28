@@ -1,0 +1,47 @@
+--- a/lib/hpke/src/group.cpp
++++ b/lib/hpke/src/group.cpp
+@@ -429,14 +429,26 @@
+ #else
+     auto* pub = EVP_PKEY_get0_EC_KEY(rpk.pkey.get());
+ 
++#if defined(OPENSSL_IS_BORINGSSL)
++    const auto* group = EC_KEY_get0_group(pub);
++    const auto* point = EC_KEY_get0_public_key(pub);
++    auto len = EC_POINT_point2oct(group, point, POINT_CONVERSION_UNCOMPRESSED,
++                                  nullptr, 0, nullptr);
++#else
+     auto len = i2o_ECPublicKey(pub, nullptr);
++#endif
+     if (len != static_cast<int>(pk_size)) {
+       throw openssl_error();
+     }
+ 
+     bytes out(len);
+     auto* data = out.data();
++#if defined(OPENSSL_IS_BORINGSSL)
++    if (EC_POINT_point2oct(group, point, POINT_CONVERSION_UNCOMPRESSED,
++                          data, out.size(), nullptr) != out.size()) {
++#else
+     if (i2o_ECPublicKey(pub, &data) == 0) {
++#endif
+       throw openssl_error();
+     }
+ #endif
+@@ -452,6 +464,17 @@
+     }
+     return std::make_unique<EVPGroup::PublicKey>(key.release());
+ #else
++#if defined(OPENSSL_IS_BORINGSSL)
++    // Match the OpenSSL reference's hybrid acceptance without skipping validation.
++    if (enc.size() == pk_size && (enc.at(0) == 0x06 || enc.at(0) == 0x07)) {
++      if ((enc.at(0) & 1) != (enc.at(enc.size() - 1) & 1)) {
++        throw std::runtime_error("Invalid hybrid public key parity");
++      }
++      auto canonical = enc;
++      canonical.at(0) = 0x04;
++      return deserialize(canonical);
++    }
++#endif
+     auto eckey = new_ec_key();
+     auto* eckey_ptr = eckey.get();
+     const auto* data_ptr = enc.data();

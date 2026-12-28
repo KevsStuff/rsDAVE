@@ -1,0 +1,32 @@
+{
+  "name": "@rsdave/verification",
+  "version": "1.3.0",
+  "private": true,
+  "type": "module",
+  "description": "JavaScript verification helpers compatible with libdave 1.3.0",
+  "license": "MIT",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./wasm": {
+      "types": "./wasm/libdave.d.ts",
+      "import": "./wasm/libdave.js"
+    }
+  },
+  "files": [
+    "src",
+    "wasm",
+    "third-party",
+    "prepare-notices.mjs"
+  ],
+  "scripts": {
+    "prepack": "node prepare-notices.mjs",
+    "test": "node --test test.mjs wasm.test.mjs"
+  },
+  "dependencies": {
+    "@noble/hashes": "2.5.1",
+    "base64-js": "1.5.1"
+  }
+}

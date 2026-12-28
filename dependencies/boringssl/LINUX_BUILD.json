@@ -1,0 +1,52 @@
+{
+  "target": "x86_64-unknown-linux-gnu",
+  "source_revision": "f24cd3cd5e22fcfda0080cfe2da127db5b26e8d3",
+  "source_archive_sha256": "289e4feb952fc0d9007e2ad546a86d8a059110c0f5dae717915b4c97e832a1ef",
+  "archive": "lib/x86_64-unknown-linux-gnu/libcrypto.a",
+  "archive_sha256": "902c61a2bc613c17c420dbe5daeac3ed041166bbb359b8e63c58a0d0088c64f8",
+  "object_count": 373,
+  "compiler": "Zig 0.17.1, Clang 22.1.8; -target x86_64-linux-gnu.2.39 -mcpu=baseline",
+  "verified_ffi_symbols": 73,
+  "builder": "Windows x64 cross compilation",
+  "cmake": "4.5.2",
+  "ninja": "1.13.2",
+  "zig_archive_url": "https://ziglang.org/download/0.17.1/zig-x86_64-windows-0.17.1.zip",
+  "zig_archive_sha256": "b03f477a1943673e02aca0f570e8030dffd536ce1f45cbc4d3326ec31159562e",
+  "archiver_and_strip": "LLVM 24.0.0git (Emscripten SDK 7.0.5)",
+  "configuration": [
+    "Release (-O3 -DNDEBUG)",
+    "C++17",
+    "PIC",
+    "assembly enabled",
+    "BUILD_TESTING=OFF",
+    "source, build and toolchain prefix mapping",
+    "debug sections stripped"
+  ],
+  "verification": "Every archive member's architecture, C ABI layout assertions, Rust FFI symbol inventory, and whole-archive target executable link verified on the Windows build host.",
+  "runtime_libraries": [
+    "libstdc++",
+    "pthread"
+  ],
+  "rebuild": "With CMake and Ninja on PATH, run cargo xtask portable <target> --archive <source.tar.gz> --zig <zig> --strip <llvm-strip> --expect-shipped. For Linux also pass --gnu-headers <target-libstdc++-14-dev/usr/include>. Keep llvm-ar and llvm-objcopy alongside llvm-strip.",
+  "gnu_cxx_headers": {
+    "package": "libstdc++-14-dev",
+    "version": "14.2.0-19",
+    "archive_url": "https://deb.debian.org/debian/pool/main/g/gcc-14/libstdc++-14-dev_14.2.0-19_amd64.deb",
+    "archive_sha256": "4b962fac5f1af0bd8b1b3f97e0f47b9d8e9a79e88802143f00ebfbd78ad87a7b",
+    "gnu_headers": "Extract the data archive from the verified Debian package and pass its usr/include directory to --gnu-headers.",
+    "undefined_cpp_symbols": [
+      "_ZSt24__throw_out_of_range_fmtPKcz",
+      "_ZdlPvm"
+    ]
+  },
+  "linux_guest_smoke": {
+    "emulator": "QEMU 10.2.0 TCG, Debian Linux guest",
+    "glibc": "2.41-12+deb13u5",
+    "libstdc++": "14.2.0-19",
+    "checks": [
+      "whole-archive link against target libstdc++",
+      "SHA-256 known answer",
+      "AES-128-GCM ciphertext and authentication-tag known answer"
+    ]
+  }
+}

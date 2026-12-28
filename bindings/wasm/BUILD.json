@@ -1,0 +1,8 @@
+{
+  "libdave": "b5463c443df74db75a713c775b09a847621e6d62",
+  "inputs_sha256": "11ab8bf26b3e9f40051aef3788e70935e9de56400a3305587680b70a3a6c61bd",
+  "outputs": {
+    "libdave.mjs": "15f9c0d9bfdb4e56f91f5b23492938325922c3e652cb00ae007fa1e5c6db84fa",
+    "libdave.wasm": "63ad32bba540041699c32ab8c8c1a0adfd923cf949185501e03597d9f58d8203"
+  }
+}

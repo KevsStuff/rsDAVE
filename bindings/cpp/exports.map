@@ -1,0 +1,4 @@
+{
+  global: dave*; rsdave*; _ZN7discord4dave*; _ZNK7discord4dave*; _ZT*N7discord4dave*;
+  local: *;
+};

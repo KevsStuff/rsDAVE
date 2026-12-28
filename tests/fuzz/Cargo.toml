@@ -1,0 +1,43 @@
+[workspace]
+
+[package]
+name = "rsdave-fuzz"
+version = "0.0.0"
+publish = false
+edition = "2024"
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+rsdave-test-provider = { path = "../provider" }
+rsdave-boringssl = { path = "../../dependencies/boringssl", features = ["x509"] }
+libfuzzer-sys = "0.4"
+mls-rs = { package = "rsdave-mls-rs", version = "0.58.2", path = "../../dependencies/mls-rs", default-features = false, features = ["dave", "tree_index"] }
+mls-rs-codec = "0.7.1"
+mls-rs-core = "0.27.0"
+tls_codec = { version = "0.5.0", features = ["mls"] }
+
+[dependencies.rsdave]
+path = "../.."
+
+[[bin]]
+name = "media"
+path = "fuzz_targets/media.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "mls"
+path = "fuzz_targets/mls.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "x509"
+path = "fuzz_targets/x509.rs"
+test = false
+doc = false
+bench = false

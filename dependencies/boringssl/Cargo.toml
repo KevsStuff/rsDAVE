@@ -1,0 +1,25 @@
+[package]
+name = "rsdave-boringssl"
+version = "1.3.0"
+edition = "2024"
+rust-version = "1.100.1"
+license = "MIT AND Apache-2.0"
+description = "Pinned BoringSSL primitives with reusable authenticated encryption buffers"
+readme = "README.md"
+links = "boringssl"
+include = ["/src/**", "/tests/**", "/build.rs", "/lib/**", "/include/**", "/BUILD.json", "/LINUX_BUILD.json", "/PORTABLE_BUILDS.json", "/tools/check_layout.c", "/LICENSE", "/LICENSE-RUST", "/README.md", "/rebuild.ps1", "/rebuild-linux.sh", "/tools/wrapper.h", "/tools/rebuild-support.ps1", "/examples/generate_bindings.rs", "/.gitattributes"]
+
+[features]
+apple-keychain = ["dep:core-foundation", "dep:security-framework-sys"]
+x509 = ["dep:ed448-goldilocks"]
+
+[dependencies]
+zeroize = "1.9.2"
+ed448-goldilocks = { version = "=0.14.0-pre.15", default-features = false, features = ["signing"], optional = true }
+
+[dev-dependencies]
+bindgen = { version = "=0.73.2", default-features = false, features = ["runtime"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+core-foundation = { version = "0.10", optional = true }
+security-framework-sys = { version = "2", features = ["OSX_10_15"], optional = true }

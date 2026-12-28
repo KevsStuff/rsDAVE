@@ -1,0 +1,26 @@
+[package]
+name = "rsdave-provider-conformance"
+version = "0.0.0"
+edition = "2024"
+rust-version = "1.100.1"
+publish = false
+
+[workspace]
+
+[dependencies]
+rsdave-test-provider = { path = "../../../../tests/provider" }
+rsdave-boringssl = { path = "../../../../dependencies/boringssl" }
+mls-rs-core = { version = "0.27.0", features = ["test_suite"] }
+mls-rs-crypto-hpke = "0.22.1"
+mls-rs-crypto-traits = "0.22.1"
+maybe-async = "0.2.11"
+zeroize = "1.9.2"
+
+[dev-dependencies]
+serde_json = "1"
+
+[patch.crates-io]
+mls-rs-core = { path = "../../../../target/provider-conformance/mls-rs-core" }
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ["cfg(mls_build_async)"] }

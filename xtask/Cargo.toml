@@ -1,0 +1,18 @@
+[package]
+name = "xtask"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[workspace]
+
+[dependencies]
+anyhow = "1"
+serde_json = { version = "1", features = ["preserve_order"] }
+sha2 = "0.11"
+toml = "1"
+walkdir = "2"
+tempfile = "3"
+regex = "1"
+zip = { version = "9.9", default-features = false, features = ["deflate"] }
+scrypt = { version = "0.12", default-features = false }

@@ -1,0 +1,66 @@
+{
+  "source": "BUILD.json",
+  "source_revision": "f24cd3cd5e22fcfda0080cfe2da127db5b26e8d3",
+  "source_archive_sha256": "289e4feb952fc0d9007e2ad546a86d8a059110c0f5dae717915b4c97e832a1ef",
+  "builder": "Windows x64 cross compilation",
+  "cmake": "4.5.2",
+  "ninja": "1.13.2",
+  "zig_archive_url": "https://ziglang.org/download/0.17.1/zig-x86_64-windows-0.17.1.zip",
+  "zig_archive_sha256": "b03f477a1943673e02aca0f570e8030dffd536ce1f45cbc4d3326ec31159562e",
+  "archiver_and_strip": "LLVM 24.0.0git (Emscripten SDK 7.0.5)",
+  "configuration": [
+    "Release (-O3 -DNDEBUG)",
+    "C++17",
+    "PIC",
+    "assembly enabled",
+    "BUILD_TESTING=OFF",
+    "source, build and toolchain prefix mapping",
+    "debug sections stripped"
+  ],
+  "verification": "Every archive member's architecture, C ABI layout assertions, Rust FFI symbol inventory, and whole-archive target executable link verified on the Windows build host.",
+  "targets": {
+    "aarch64-unknown-linux-gnu": {
+      "archive": "lib/aarch64-unknown-linux-gnu/libcrypto.a",
+      "sha256": "22028e46c1cdacbc4c19eb156fce37cc5e180f45175f49419a13c75d13d2f258",
+      "object_count": 373,
+      "compiler": "Zig 0.17.1, Clang 22.1.8; -target aarch64-linux-gnu.2.39 -mcpu=baseline",
+      "verified_ffi_symbols": 73,
+      "gnu_cxx_headers": {
+        "package": "libstdc++-14-dev",
+        "version": "14.2.0-19",
+        "archive_url": "https://deb.debian.org/debian/pool/main/g/gcc-14/libstdc++-14-dev_14.2.0-19_arm64.deb",
+        "archive_sha256": "8760122d044cd8eb8c69426311d6b5ce7bb8f0f76e9cda1944d153ae878138f8",
+        "gnu_headers": "Extract the data archive from the verified Debian package and pass its usr/include directory to --gnu-headers.",
+        "undefined_cpp_symbols": [
+          "_ZSt24__throw_out_of_range_fmtPKcz",
+          "_ZdlPvm"
+        ]
+      },
+      "linux_guest_smoke": {
+        "emulator": "QEMU 10.2.0 TCG, Debian Linux guest",
+        "glibc": "2.41-12+deb13u5",
+        "libstdc++": "14.2.0-19",
+        "checks": [
+          "whole-archive link against target libstdc++",
+          "SHA-256 known answer",
+          "AES-128-GCM ciphertext and authentication-tag known answer"
+        ]
+      }
+    },
+    "x86_64-apple-darwin": {
+      "archive": "lib/x86_64-apple-darwin/libcrypto.a",
+      "sha256": "a910d7a4766efdc7b0406a7555a24f2c70e65dd9b6db703870edf91a69c02906",
+      "object_count": 373,
+      "compiler": "Zig 0.17.1, Clang 22.1.8; -target x86_64-macos.11.0 -mcpu=baseline",
+      "verified_ffi_symbols": 73
+    },
+    "aarch64-apple-darwin": {
+      "archive": "lib/aarch64-apple-darwin/libcrypto.a",
+      "sha256": "bc78adea3d3a6da727735579ca9addbc5f32499c6901e8405867969beed60662",
+      "object_count": 373,
+      "compiler": "Zig 0.17.1, Clang 22.1.8; -target aarch64-macos.11.0 -mcpu=baseline",
+      "verified_ffi_symbols": 73
+    }
+  },
+  "rebuild": "With CMake and Ninja on PATH, run cargo xtask portable <target> --archive <source.tar.gz> --zig <zig> --strip <llvm-strip> --expect-shipped. For Linux also pass --gnu-headers <target-libstdc++-14-dev/usr/include>. Keep llvm-ar and llvm-objcopy alongside llvm-strip."
+}
