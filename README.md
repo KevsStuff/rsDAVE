@@ -1,6 +1,6 @@
 # rsDAVE 1.3.0
 
-Rust implementation of [Discord DAVE v1](https://daveprotocol.com/) with MLS sessions, identity verification and encrypted Opus, VP8, VP9, H.264, H.265 and AV1 frames. Applications handle gateway signaling and media transport. The reference is official libdave 1.3.0.
+Rust implementation of [Discord DAVE v1.3.0](https://daveprotocol.com/) with MLS sessions, identity verification and encrypted Opus, VP8, VP9, H.264, H.265 and AV1 frames. Applications handle gateway signaling and media transport. The reference is official libdave 1.3.0.
 
 ## Build
 
